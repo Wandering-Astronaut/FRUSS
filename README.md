@@ -55,4 +55,3 @@ fruss/
     └── fruss.sql
 ```
 
-> Nov 29, 2023 – Dec 15, 2023
